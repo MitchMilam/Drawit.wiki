@@ -2,10 +2,10 @@ Welcome to the Drawit wiki!
 
 If you change ImageWithTouch to this: 
 
-`using Xamarin.Forms;
+    using Xamarin.Forms;
 
-namespace DrawIt
-{
+    namespace DrawIt
+    {
 	public class ImageWithTouch : Image 
 	{
 		
@@ -24,6 +24,6 @@ namespace DrawIt
 			}
 		}
 	}
-}`
+    }
 
 you will no longer get a depreciated code warning. 
